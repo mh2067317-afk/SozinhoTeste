@@ -1,0 +1,24 @@
+{
+  "name": "sozinhoteste",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mh2067317-afk/SozinhoTeste#readme",
+  "bugs": {
+    "url": "https://github.com/mh2067317-afk/SozinhoTeste/issues"
+  },
+  "repository": {
+    "type": "module",
+    "url": "git+https://github.com/mh2067317-afk/SozinhoTeste.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev":  "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
